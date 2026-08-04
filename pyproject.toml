@@ -1,0 +1,9 @@
+[project]
+name = "dirtree-scan"
+version = "0.1.0"
+description = "Pruned directory tree lister with depth, size, and ignore filters."
+authors = [{ name = "omenoli" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+dirtree = "dirtree:main"
